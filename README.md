@@ -1,0 +1,1 @@
+bundle-sz-fast checks tsconfig aliases and prints a short summary table.
